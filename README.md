@@ -7,6 +7,8 @@
 
 **Доля одобрений** = решения с `action_taken` 1 или 2 / решения с `action_taken` 1, 2, 3 (1 — выдан, 2 — одобрен, но не принят, 3 — отказ).
 
+**Кому нужен ответ:** аналитику, который выбирает, каких кредиторов разбирать подробнее.
+
 ## Данные
 Одна строка `data/decisions.csv` — одно опубликованное решение по заявке. Источник: HMDA Data Browser API (CFPB/FFIEC), снимок от 10.10.2026, взят из [карточки данных курса](https://github.com/riasnoi/data-analysis-course/blob/bf506ef4803f40107d6ede048f1b373ee45f5aed/lessons/01-introduction/data/card.md).
 
@@ -24,7 +26,7 @@ jupyter nbconvert --to notebook --execute --inplace SQL.ipynb
 jupyter nbconvert --to notebook --execute --inplace grafiki-ustoychivosti.ipynb
 ```
 
-Таблицы и графики появятся в `outputs/`.
+Таблицы и графики появятся в `outputs/`. Краткий отчёт — в [REPORT.md](REPORT.md).
 
 ## Главный результат
 - Сырая доля: от 66,4% (Navy Federal, 93/140) до 99,2% (Draper and Kramer, 117/118); по всем решениям 89,9%.
